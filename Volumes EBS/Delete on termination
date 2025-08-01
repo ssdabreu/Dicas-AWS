@@ -1,0 +1,7 @@
+Para habilitar ou desabilitar que o volume seja deletado ao deletar a instância:
+
+aws ec2 modify-instance-attribute --instance-id i-077e9c2f1717c405c --block-device-mappings "[{\"DeviceName\": \"/dev/xvda\",\"Ebs\":{\"DeleteOnTermination\":false}}]"
+
+--instance-id = aqui deve constar o ID da instancia a ser deletada
+/dev/xvda = Altere apara o nome do volume dentro da instância
+false = false para evitar que seja deletado e true para permitir que seja deletado
